@@ -6,5 +6,6 @@ El proyecto posee licencia GPL V3 para que cualquiera lo pueda reproducir, mejor
 
 # Descargar la aplicación
 1. Buscar la aplicación en el playstore como "intirecon".
+![](https://github.com/gmjuanchii/utn_proyecto/blob/master/DescargarApp/1-%20Descargar%20Aplicacion.png)
 1. Una vez
 
