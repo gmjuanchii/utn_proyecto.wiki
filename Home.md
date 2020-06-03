@@ -1,3 +1,3 @@
 # Proyecto Reconocedor de Billetes
 
-El proyecto tiene como objetivo desarrollar una aplicación para dispositivos móviles capaz de reconocer billetes de forma accesible que facilite la integración social de personas en situación de discapacidad visual. El proyecto debe ser de licencia libre para que cualquiera lo pueda reproducir, mejorar, adaptar y usar libremente.
+El proyecto tiene como objetivo desarrollar una aplicación para dispositivos móviles capaz de reconocer billetes de forma accesible y facilitar la integración social de personas en situación de discapacidad visual. El proyecto debe ser de licencia libre para que cualquiera lo pueda reproducir, mejorar, adaptar y usar libremente.
