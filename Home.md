@@ -8,5 +8,5 @@ El proyecto posee licencia GPL V3 para que cualquiera lo pueda reproducir, mejor
 1. Buscar la aplicación en el playstore como "intirecon".
 
 1. Una vez descargada, debemos ingresar a Ajustes y buscar la aplicación
-
+![](https://github.com/gmjuanchii/utn_proyecto/blob/master/DescargarApp/2-%20Buscar%20Aplicaciones.jpg)
 
