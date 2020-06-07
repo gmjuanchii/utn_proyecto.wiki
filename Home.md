@@ -1,14 +1,22 @@
-# Proyecto Reconocedor de Billetes
-
-El proyecto tiene como objetivo desarrollar una aplicación para dispositivos móviles capaz de reconocer billetes de forma accesible y facilitar la integración social de personas en situación de discapacidad visual.
-
-El proyecto posee licencia GPL V3 para que cualquiera lo pueda reproducir, mejorar, adaptar y usar libremente.
-
 # Descargar la aplicación
-1. Buscar la aplicación en el playstore como "intirecon".
 
-1. Una vez descargada, debemos ingresar a Ajustes y buscar la aplicación
+**1. Buscar la aplicación en el playstore como "intirecon".**
+
+<img src="https://github.com/gmjuanchii/utn_proyecto/blob/master/DescargarApp/1-%20Instalar%20app.jpg" width="200" height="400">
 
 
-![](https://github.com/gmjuanchii/utn_proyecto/blob/master/DescargarApp/2-%20Buscar%20Aplicaciones.jpg)
+**2. Otorgar permisos manualmente**
 
+* Dirigirnos a los ajustes del celular
+* Luego, sección aplicaciones.
+* Buscar aplicación Recon
+* Presionar "Permisos"
+* Habilitar opciones de Cámara y Almacenamiento
+
+<img src="https://github.com/gmjuanchii/utn_proyecto/blob/master/DescargarApp/2-%20Permisos.png" width="200" height="400">
+
+<img src="https://github.com/gmjuanchii/utn_proyecto/blob/master/DescargarApp/3-%20Otorgar%20Permisos.png" width="200" height="400">
+
+**3. Ejecutar la aplicación**
+
+Al iniciar la aplicación se encenderá el flash de la cámara. Enfoque el billete y presione la pantalla, una voz le indicará el resultado detectado.
