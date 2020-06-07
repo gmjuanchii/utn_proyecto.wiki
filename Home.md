@@ -7,6 +7,7 @@
 
 **2. Otorgar permisos manualmente**
 
+Una vez descargada la aplicacion no debe ejecutarla porque ocurrirá un erorr. Por favor, realizar lo siguiente:
 * Dirigirnos a los ajustes del celular
 * Luego, sección aplicaciones.
 * Buscar aplicación Recon
